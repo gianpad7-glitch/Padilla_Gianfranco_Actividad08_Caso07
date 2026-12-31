@@ -1,0 +1,7 @@
+{
+  "name": "gianfranco-padilla/reclamos-unidades",
+  "type": "project",
+  "license": "proprietary",
+  "require": {"php": ">=8.1", "ext-pdo": "*", "ext-pdo_mysql": "*"},
+  "autoload": {"psr-4": {"Taller\\": "src/"}}
+}

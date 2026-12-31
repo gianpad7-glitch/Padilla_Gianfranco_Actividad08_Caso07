@@ -1,0 +1,22 @@
+:root { color-scheme:light; font-family:system-ui,sans-serif; color:#22222d; background:#f4f3f7 }
+* { box-sizing:border-box }
+body { margin:0 }
+header { background:#29233e; color:#fff }
+nav,main { max-width:1120px; margin:auto; padding:1rem 1.2rem }
+nav { display:flex; gap:1rem; align-items:center; flex-wrap:wrap }
+nav a { margin-right:auto; color:white; text-decoration:none; font-weight:720 }
+a { color:#503594 }
+h1 { letter-spacing:-.03em }
+h2 { font-size:1.25rem; margin-top:.15rem }
+.panel { background:white; border:1px solid #d9d5e2; border-radius:12px; padding:1rem; margin:1rem 0; overflow:auto }
+.abono { border-color:#8cb6a8; background:#eef8f4 }
+.error { background:#fff0ed; border:1px solid #deb2aa; border-radius:8px; padding:1rem }
+table { width:100%; border-collapse:collapse; text-align:left }
+th,td { padding:.55rem; border-bottom:1px solid #e7e2ed }
+th { background:#f0ebf7 }
+label { display:inline-flex; flex-direction:column; gap:.25rem; margin:.45rem .5rem .45rem 0 }
+.ingreso { max-width:475px }
+.ingreso label { display:flex }
+button,input,textarea { font:inherit; padding:.5rem; border:1px solid #a89abc; border-radius:7px }
+button { background:#523985; color:white; cursor:pointer }
+summary { cursor:pointer }
